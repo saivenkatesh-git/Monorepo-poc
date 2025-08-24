@@ -17,6 +17,9 @@
     "frontend-2#build": {
       "dependsOn": ["^build"],
       "outputs": [".next/**", "!.next/cache/**"]
+    },
+    "dev": {
+      
     }
   }
 }
